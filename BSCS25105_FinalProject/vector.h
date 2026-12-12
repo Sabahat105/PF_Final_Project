@@ -15,7 +15,7 @@ const int VEC_ERR_EMPTY = -4; // operation on an empty vector
    type (int, double, struct ). */
 struct Vector
 {
-    void* data;       // heap block holding the elements 
+    void* data;        // heap block holding the elements 
     size_t elem_size;  // size of one element in bytes 
     size_t size;       // number of elements currently stored 
     size_t capacity;   // number of elements the block can hold 
@@ -117,6 +117,8 @@ int vec_resize(Vector* v, size_t new_size);
 // v: vector.
 // Returns: VEC_OK, VEC_ERR_ARG (v is NULL or not created).
 int vec_clear(Vector* v);
+
+
 // vec_reverse: reverses the order of the elements.
 // v: vector.
 // Returns: VEC_OK, VEC_ERR_ARG (v is NULL or not created).
@@ -131,10 +133,12 @@ typedef int (*VecCompare)(const void* a, const void* b);
 // v: vector, key: address of the value to look for,
 // cmp: the compare function (cmp(element, key) is 0 for a match).
 // Returns: the index of the first match, or -1 if not found
-// (also -1 when v, key or cmp is NULL).
+// also -1 when v, key or cmp is NULL .
 long vec_find(const Vector* v, const void* key, VecCompare cmp);
+
 // vec_sort: sorts the elements using the compare function.
-// v: vector, cmp: the compare function (see VecCompare above).
+// v: vector, cmp: the compare function .
 // Returns: VEC_OK, VEC_ERR_ARG (v or cmp is NULL, or v is not created).
 int vec_sort(Vector* v, VecCompare cmp);
+
 #endif
