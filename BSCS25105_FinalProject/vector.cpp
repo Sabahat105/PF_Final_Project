@@ -210,3 +210,138 @@ size_t vec_capacity(const Vector* v)
     }
     return v->capacity;
 }
+int vec_reserve(Vector* v, size_t min_capacity)
+{
+    if (v == nullptr || v->data == nullptr)
+    {
+        return VEC_ERR_ARG;
+    }
+    if (min_capacity <= v->capacity)
+    {
+        return VEC_OK;
+    }
+    if (min_capacity > SIZE_LIMIT / v->elem_size)
+    {
+        return VEC_ERR_MEMORY;
+    }
+    void* p = realloc(v->data, min_capacity * v->elem_size);
+    if (p == nullptr)
+    {
+        return VEC_ERR_MEMORY;
+    }
+    v->data = p;
+    v->capacity = min_capacity;
+    return VEC_OK;
+}
+
+int vec_shrink(Vector* v)
+{
+    if (v == nullptr || v->data == nullptr)
+    {
+        return VEC_ERR_ARG;
+    }
+    size_t target = v->size;
+    if (target == 0)
+    {
+        target = 1;
+    }
+    if (target >= v->capacity)
+    {
+        return VEC_OK;
+    }
+    void* p = realloc(v->data, target * v->elem_size);
+    if (p == nullptr)
+    {
+        return VEC_ERR_MEMORY;
+    }
+    v->data = p;
+    v->capacity = target;
+    return VEC_OK;
+}
+
+int vec_resize(Vector* v, size_t new_size)
+{
+    if (v == nullptr || v->data == nullptr)
+    {
+        return VEC_ERR_ARG;
+    }
+    if (new_size > v->size)
+    {
+        int rc = vec_reserve(v, new_size);
+        if (rc != VEC_OK)
+        {
+            return rc;
+        }
+        char* d = (char*)v->data;
+        memset(d + v->size * v->elem_size, 0, (new_size - v->size) * v->elem_size);
+    }
+    v->size = new_size;
+    return VEC_OK;
+}
+int vec_clear(Vector* v)
+{
+    if (v == nullptr || v->data == nullptr)
+    {
+        return VEC_ERR_ARG;
+    }
+    v->size = 0;
+    return VEC_OK;
+}
+int vec_reverse(Vector* v)
+{
+    if (v == nullptr || v->data == nullptr)
+    {
+        return VEC_ERR_ARG;
+    }
+    if (v->size < 2)
+    {
+        return VEC_OK;
+    }
+    char* d = (char*)v->data;
+    size_t left = 0;
+    size_t right = v->size - 1;
+    while (left < right)
+    {
+        char* a = d + left * v->elem_size;
+        char* b = d + right * v->elem_size;
+        for (size_t k = 0; k < v->elem_size; k++)
+        {
+            char tmp = a[k];
+            a[k] = b[k];
+            b[k] = tmp;
+        }
+        left++;
+        right--;
+    }
+    return VEC_OK;
+}
+
+long vec_find(const Vector* v, const void* key, VecCompare cmp)
+{
+    if (v == nullptr || v->data == nullptr || key == nullptr || cmp == nullptr)
+    {
+        return -1;
+    }
+    const char* d = (const char*)v->data;
+    for (size_t i = 0; i < v->size; i++)
+    {
+        if (cmp(d + i * v->elem_size, key) == 0)
+        {
+            return (long)i;
+        }
+    }
+    return -1;
+}
+
+int vec_sort(Vector* v, VecCompare cmp)
+{
+    if (v == nullptr || v->data == nullptr || cmp == nullptr)
+    {
+        return VEC_ERR_ARG;
+    }
+    if (v->size > 1)
+    {
+        qsort(v->data, v->size, v->elem_size, cmp);
+    }
+    return VEC_OK;
+}

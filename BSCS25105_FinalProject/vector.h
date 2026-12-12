@@ -76,6 +76,14 @@ int vec_insert(Vector* v, size_t index, const void* elem);
 */
 int vec_erase(Vector* v, size_t index);
 
+
+// vec_reserve: makes sure the capacity is at least min_capacity.
+// The size and the elements do not change.
+// v: vector, min_capacity: the smallest capacity wanted.
+// Returns: VEC_OK, VEC_ERR_ARG (v is NULL or not created), VEC_ERR_MEMORY.
+int vec_reserve(Vector* v, size_t min_capacity);
+
+
 /* vec_size
    Purpose : returns the number of stored elements.
    Params  : v is vector
@@ -90,4 +98,43 @@ size_t vec_size(const Vector* v);
 */
 size_t vec_capacity(const Vector* v);
 
+// vec_shrink: reduces the capacity to the size, to give back unused memory.
+// An empty vector keeps a capacity of 1.
+// The size and the elements do not change.
+// v: vector.
+// Returns: VEC_OK, VEC_ERR_ARG (v is NULL or not created), VEC_ERR_MEMORY.
+int vec_shrink(Vector* v);
+
+// vec_resize: sets the size to new_size.
+// When growing, the new elements are filled with zero bytes.
+// When shrinking, the extra elements are dropped.
+// v: vector, new_size: the size wanted.
+// Returns: VEC_OK, VEC_ERR_ARG (v is NULL or not created), VEC_ERR_MEMORY.
+int vec_resize(Vector* v, size_t new_size);
+
+// vec_clear: removes all the elements. The size becomes 0.
+// The capacity does not change, so the memory is kept for later use.
+// v: vector.
+// Returns: VEC_OK, VEC_ERR_ARG (v is NULL or not created).
+int vec_clear(Vector* v);
+// vec_reverse: reverses the order of the elements.
+// v: vector.
+// Returns: VEC_OK, VEC_ERR_ARG (v is NULL or not created).
+int vec_reverse(Vector* v);
+
+// VecCompare: a function that compares two elements.
+// It returns 0 when they are equal, a negative number when a comes
+// before b, and a positive number when a comes after b.
+typedef int (*VecCompare)(const void* a, const void* b);
+
+// vec_find: looks for the first element that is equal to *key.
+// v: vector, key: address of the value to look for,
+// cmp: the compare function (cmp(element, key) is 0 for a match).
+// Returns: the index of the first match, or -1 if not found
+// (also -1 when v, key or cmp is NULL).
+long vec_find(const Vector* v, const void* key, VecCompare cmp);
+// vec_sort: sorts the elements using the compare function.
+// v: vector, cmp: the compare function (see VecCompare above).
+// Returns: VEC_OK, VEC_ERR_ARG (v or cmp is NULL, or v is not created).
+int vec_sort(Vector* v, VecCompare cmp);
 #endif
