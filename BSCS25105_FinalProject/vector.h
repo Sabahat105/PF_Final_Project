@@ -5,11 +5,11 @@
 #include <cstdlib>
 
 // Return codes   
-const int VEC_OK = 0;//success 
-const int VEC_ERR_ARG = -1;// null pointer or invalid argument 
-const int VEC_ERR_MEMORY = -2; // malloc/realloc failed or size overflow 
-const int VEC_ERR_INDEX = -3; //index out of range 
-const int VEC_ERR_EMPTY = -4;// operation on an empty vector 
+const int VEC_OK = 0; //success 
+const int VEC_ERR_ARG = -1; // null pointer or invalid argument 
+const int VEC_ERR_MEMORY = -2;// malloc/realloc failed or size overflow 
+const int VEC_ERR_INDEX = -3; // index out of range 
+const int VEC_ERR_EMPTY = -4; // operation on an empty vector 
 
 /* Generic vector  stores raw bytes, so it works for any element
    type (int, double, struct ). */
@@ -20,7 +20,6 @@ struct Vector
     size_t size;       // number of elements currently stored 
     size_t capacity;   // number of elements the block can hold 
 };
-
 /* vec_create
    Purpose : initialises a vector for elements of elem_size bytes .
    Params  : v is the vector to initialise and must not already own memory,elem_size = sizeof(eleme type)

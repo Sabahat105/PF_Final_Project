@@ -6,7 +6,6 @@
 
 // Largest value a size_t can hold 
 static const size_t SIZE_LIMIT = (size_t)-1;
-
 /*
    Internal helper:
    makes sure there is room for one more element.
@@ -16,8 +15,9 @@ static const size_t SIZE_LIMIT = (size_t)-1;
 static int grow_if_full(Vector* v)
 {
     if (v->size < v->capacity)
+    {
         return VEC_OK;
-
+    }
     size_t new_cap;
     if (v->capacity == 0)
     {
@@ -26,15 +26,20 @@ static int grow_if_full(Vector* v)
     else
     {
         if (v->capacity > SIZE_LIMIT / 2)
+        {
             return VEC_ERR_MEMORY;
+        }
         new_cap = v->capacity * 2;
     }
-
     if (new_cap > SIZE_LIMIT / v->elem_size)
+    {
         return VEC_ERR_MEMORY;
+    }
     void* p = realloc(v->data, new_cap * v->elem_size);
     if (p == nullptr)
-        return VEC_ERR_MEMORY;   
+    {
+        return VEC_ERR_MEMORY;
+    }
     v->data = p;
     v->capacity = new_cap;
     return VEC_OK;
@@ -43,13 +48,17 @@ static int grow_if_full(Vector* v)
 int vec_create(Vector* v, size_t elem_size)
 {
     if (v == nullptr || elem_size == 0 || elem_size > SIZE_LIMIT / 2)
+    {
         return VEC_ERR_ARG;
+    }
     v->elem_size = elem_size;
     v->size = 0;
     v->capacity = 0;
     v->data = malloc(2 * elem_size);
     if (v->data == nullptr)
+    {
         return VEC_ERR_MEMORY;
+    }
     v->capacity = 2;
     return VEC_OK;
 }
@@ -57,7 +66,9 @@ int vec_create(Vector* v, size_t elem_size)
 void vec_destroy(Vector* v)
 {
     if (v == nullptr)
+    {
         return;
+    }
     free(v->data);
     v->data = nullptr;
     v->size = 0;
@@ -67,16 +78,22 @@ void vec_destroy(Vector* v)
 int vec_push(Vector* v, const void* elem)
 {
     if (v == nullptr || v->data == nullptr || elem == nullptr)
+    {
         return VEC_ERR_ARG;
+    }
     uintptr_t base = (uintptr_t)v->data;
     uintptr_t e = (uintptr_t)elem;
     bool inside = (e >= base && e < base + v->size * v->elem_size);
     size_t offset = inside ? (size_t)(e - base) : 0;
     if (grow_if_full(v) != VEC_OK)
+    {
         return VEC_ERR_MEMORY;
+    }
     char* d = (char*)v->data;
     if (inside)
+    {
         elem = d + offset;
+    }
     memcpy(d + v->size * v->elem_size, elem, v->elem_size);
     v->size++;
     return VEC_OK;
@@ -85,12 +102,18 @@ int vec_push(Vector* v, const void* elem)
 int vec_pop(Vector* v, void* out)
 {
     if (v == nullptr || v->data == nullptr)
+    {
         return VEC_ERR_ARG;
+    }
     if (v->size == 0)
+    {
         return VEC_ERR_EMPTY;
+    }
     char* d = (char*)v->data;
     if (out != nullptr)
+    {
         memcpy(out, d + (v->size - 1) * v->elem_size, v->elem_size);
+    }
     v->size--;
     return VEC_OK;
 }
@@ -98,9 +121,13 @@ int vec_pop(Vector* v, void* out)
 int vec_get(const Vector* v, size_t index, void* out)
 {
     if (v == nullptr || v->data == nullptr || out == nullptr)
+    {
         return VEC_ERR_ARG;
+    }
     if (index >= v->size)
+    {
         return VEC_ERR_INDEX;
+    }
     const char* d = (const char*)v->data;
     memcpy(out, d + index * v->elem_size, v->elem_size);
     return VEC_OK;
@@ -109,9 +136,13 @@ int vec_get(const Vector* v, size_t index, void* out)
 int vec_set(Vector* v, size_t index, const void* elem)
 {
     if (v == nullptr || v->data == nullptr || elem == nullptr)
+    {
         return VEC_ERR_ARG;
+    }
     if (index >= v->size)
+    {
         return VEC_ERR_INDEX;
+    }
     char* d = (char*)v->data;
     memmove(d + index * v->elem_size, elem, v->elem_size);
     return VEC_OK;
@@ -120,12 +151,18 @@ int vec_set(Vector* v, size_t index, const void* elem)
 int vec_insert(Vector* v, size_t index, const void* elem)
 {
     if (v == nullptr || v->data == nullptr || elem == nullptr)
+    {
         return VEC_ERR_ARG;
+    }
     if (index > v->size)
+    {
         return VEC_ERR_INDEX;
+    }
     void* tmp = malloc(v->elem_size);
     if (tmp == nullptr)
+    {
         return VEC_ERR_MEMORY;
+    }
     memcpy(tmp, elem, v->elem_size);
     if (grow_if_full(v) != VEC_OK)
     {
@@ -143,10 +180,13 @@ int vec_insert(Vector* v, size_t index, const void* elem)
 int vec_erase(Vector* v, size_t index)
 {
     if (v == nullptr || v->data == nullptr)
+    {
         return VEC_ERR_ARG;
+    }
     if (index >= v->size)
+    {
         return VEC_ERR_INDEX;
-
+    }
     char* d = (char*)v->data;
     memmove(d + index * v->elem_size, d + (index + 1) * v->elem_size, (v->size - index - 1) * v->elem_size);
     v->size--;
@@ -156,13 +196,17 @@ int vec_erase(Vector* v, size_t index)
 size_t vec_size(const Vector* v)
 {
     if (v == nullptr)
+    {
         return 0;
+    }
     return v->size;
 }
 
 size_t vec_capacity(const Vector* v)
 {
     if (v == nullptr)
+    {
         return 0;
+    }
     return v->capacity;
 }
