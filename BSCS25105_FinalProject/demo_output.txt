@@ -1,0 +1,509 @@
+[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 0, capacity 2[0m  [38;2;29;185;84m[..][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[HTitle: Artist: Length minutes (0-99): Length seconds (0-59): [38;2;29;185;84mSong added.[0m
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 1, capacity 2[0m  [38;2;29;185;84m[#.][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[HTitle: Artist: Length minutes (0-99): Length seconds (0-59): [38;2;29;185;84mSong added.[0m
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 2, capacity 2[0m  [38;2;29;185;84m[##][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[HTitle: Artist: Length minutes (0-99): Length seconds (0-59): [38;2;29;185;84mSong added.[0m
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 3, capacity 4[0m  [38;2;29;185;84m[###.][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[HInsert at position (1-4): Title: Artist: Length minutes (0-99): Length seconds (0-59): [38;2;29;185;84mSong inserted at position 2.[0m
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[H
+[38;2;29;185;84m+-----+--------------------------+------------------+--------+------------+[0m
+[38;2;29;185;84m|[0m [1;97mNo [0m [38;2;29;185;84m|[0m [1;97mTitle                   [0m [38;2;29;185;84m|[0m [1;97mArtist          [0m [38;2;29;185;84m|[0m [1;97mLength[0m [38;2;29;185;84m|[0m [1;97m          [0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m+-----+--------------------------+------------------+--------+------------+[0m
+[38;2;29;185;84m|[0m [90m1  [0m [38;2;29;185;84m|[0m [1;97mHotel California        [0m [38;2;29;185;84m|[0m [90mEagles          [0m [38;2;29;185;84m|[0m [90m6:30  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m##########[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m|[0m [90m2  [0m [38;2;29;185;84m|[0m [1;97mYesterday               [0m [38;2;29;185;84m|[0m [90mThe Beatles     [0m [38;2;29;185;84m|[0m [90m2:05  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m###.......[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m|[0m [90m3  [0m [38;2;29;185;84m|[0m [1;97mImagine                 [0m [38;2;29;185;84m|[0m [90mJohn Lennon     [0m [38;2;29;185;84m|[0m [90m3:04  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m####......[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m|[0m [90m4  [0m [38;2;29;185;84m|[0m [1;97mBohemian Rhapsody       [0m [38;2;29;185;84m|[0m [90mQueen           [0m [38;2;29;185;84m|[0m [90m5:55  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m#########.[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m+-----+--------------------------+------------------+--------+------------+[0m
+[90mSongs: 4   Total length: 17 min 34 sec[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[HEdit the song at position (1-4): Current song: [1;97mYesterday[0m by The Beatles (2:05)
+[90mEnter the new details.[0m
+Title: Artist: Length minutes (0-99): Length seconds (0-59): [38;2;29;185;84mSong updated.[0m
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[H1. By title (A to Z)
+2. By length (shortest first)
+Sort by (1-2): [38;2;29;185;84mThe playlist is sorted.[0m
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[H
+[38;2;29;185;84m+-----+--------------------------+------------------+--------+------------+[0m
+[38;2;29;185;84m|[0m [1;97mNo [0m [38;2;29;185;84m|[0m [1;97mTitle                   [0m [38;2;29;185;84m|[0m [1;97mArtist          [0m [38;2;29;185;84m|[0m [1;97mLength[0m [38;2;29;185;84m|[0m [1;97m          [0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m+-----+--------------------------+------------------+--------+------------+[0m
+[38;2;29;185;84m|[0m [90m1  [0m [38;2;29;185;84m|[0m [1;97mBohemian Rhapsody       [0m [38;2;29;185;84m|[0m [90mQueen           [0m [38;2;29;185;84m|[0m [90m5:55  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m#########.[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m|[0m [90m2  [0m [38;2;29;185;84m|[0m [1;97mHotel California        [0m [38;2;29;185;84m|[0m [90mEagles          [0m [38;2;29;185;84m|[0m [90m6:30  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m##########[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m|[0m [90m3  [0m [38;2;29;185;84m|[0m [1;97mImagine                 [0m [38;2;29;185;84m|[0m [90mJohn Lennon     [0m [38;2;29;185;84m|[0m [90m3:04  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m####......[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m|[0m [90m4  [0m [38;2;29;185;84m|[0m [1;97mLet It Be               [0m [38;2;29;185;84m|[0m [90mThe Beatles     [0m [38;2;29;185;84m|[0m [90m3:50  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m#####.....[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m+-----+--------------------------+------------------+--------+------------+[0m
+[90mSongs: 4   Total length: 19 min 19 sec[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[H1. By title (A to Z)
+2. By length (shortest first)
+Sort by (1-2): [38;2;29;185;84mThe playlist is sorted.[0m
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[H
+[38;2;29;185;84m+-----+--------------------------+------------------+--------+------------+[0m
+[38;2;29;185;84m|[0m [1;97mNo [0m [38;2;29;185;84m|[0m [1;97mTitle                   [0m [38;2;29;185;84m|[0m [1;97mArtist          [0m [38;2;29;185;84m|[0m [1;97mLength[0m [38;2;29;185;84m|[0m [1;97m          [0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m+-----+--------------------------+------------------+--------+------------+[0m
+[38;2;29;185;84m|[0m [90m1  [0m [38;2;29;185;84m|[0m [1;97mImagine                 [0m [38;2;29;185;84m|[0m [90mJohn Lennon     [0m [38;2;29;185;84m|[0m [90m3:04  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m####......[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m|[0m [90m2  [0m [38;2;29;185;84m|[0m [1;97mLet It Be               [0m [38;2;29;185;84m|[0m [90mThe Beatles     [0m [38;2;29;185;84m|[0m [90m3:50  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m#####.....[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m|[0m [90m3  [0m [38;2;29;185;84m|[0m [1;97mBohemian Rhapsody       [0m [38;2;29;185;84m|[0m [90mQueen           [0m [38;2;29;185;84m|[0m [90m5:55  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m#########.[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m|[0m [90m4  [0m [38;2;29;185;84m|[0m [1;97mHotel California        [0m [38;2;29;185;84m|[0m [90mEagles          [0m [38;2;29;185;84m|[0m [90m6:30  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m##########[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m+-----+--------------------------+------------------+--------+------------+[0m
+[90mSongs: 4   Total length: 19 min 19 sec[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[HTitle to search: [38;2;29;185;84mFound at position 1: [0m[1;97mImagine[0m by John Lennon (3:04)
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[HTitle to search: [91mNo song with that title was found.[0m
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[H[38;2;29;185;84mThe playlist is reversed.[0m
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[H
+[38;2;29;185;84m+-----+--------------------------+------------------+--------+------------+[0m
+[38;2;29;185;84m|[0m [1;97mNo [0m [38;2;29;185;84m|[0m [1;97mTitle                   [0m [38;2;29;185;84m|[0m [1;97mArtist          [0m [38;2;29;185;84m|[0m [1;97mLength[0m [38;2;29;185;84m|[0m [1;97m          [0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m+-----+--------------------------+------------------+--------+------------+[0m
+[38;2;29;185;84m|[0m [90m1  [0m [38;2;29;185;84m|[0m [1;97mHotel California        [0m [38;2;29;185;84m|[0m [90mEagles          [0m [38;2;29;185;84m|[0m [90m6:30  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m##########[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m|[0m [90m2  [0m [38;2;29;185;84m|[0m [1;97mBohemian Rhapsody       [0m [38;2;29;185;84m|[0m [90mQueen           [0m [38;2;29;185;84m|[0m [90m5:55  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m#########.[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m|[0m [90m3  [0m [38;2;29;185;84m|[0m [1;97mLet It Be               [0m [38;2;29;185;84m|[0m [90mThe Beatles     [0m [38;2;29;185;84m|[0m [90m3:50  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m#####.....[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m|[0m [90m4  [0m [38;2;29;185;84m|[0m [1;97mImagine                 [0m [38;2;29;185;84m|[0m [90mJohn Lennon     [0m [38;2;29;185;84m|[0m [90m3:04  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m####......[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m+-----+--------------------------+------------------+--------+------------+[0m
+[90mSongs: 4   Total length: 19 min 19 sec[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[H[38;2;29;185;84mSaved 4 songs to playlist.txt.[0m
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[HDelete the song at position (1-4): [38;2;29;185;84mDeleted: Hotel California[0m
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 3, capacity 4[0m  [38;2;29;185;84m[###.][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[HRemove all songs ? 1 = yes, 0 = no  (0-1): [38;2;29;185;84mThe playlist is cleared.[0m
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 0, capacity 4[0m  [38;2;29;185;84m[....][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[H
+[90mThe playlist is empty.[0m
+[90mVector: size 0, capacity 4[0m  [38;2;29;185;84m[....][0m
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 0, capacity 4[0m  [38;2;29;185;84m[....][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[H[38;2;29;185;84mLoaded 4 songs from playlist.txt.[0m
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[H
+[38;2;29;185;84m+-----+--------------------------+------------------+--------+------------+[0m
+[38;2;29;185;84m|[0m [1;97mNo [0m [38;2;29;185;84m|[0m [1;97mTitle                   [0m [38;2;29;185;84m|[0m [1;97mArtist          [0m [38;2;29;185;84m|[0m [1;97mLength[0m [38;2;29;185;84m|[0m [1;97m          [0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m+-----+--------------------------+------------------+--------+------------+[0m
+[38;2;29;185;84m|[0m [90m1  [0m [38;2;29;185;84m|[0m [1;97mHotel California        [0m [38;2;29;185;84m|[0m [90mEagles          [0m [38;2;29;185;84m|[0m [90m6:30  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m##########[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m|[0m [90m2  [0m [38;2;29;185;84m|[0m [1;97mBohemian Rhapsody       [0m [38;2;29;185;84m|[0m [90mQueen           [0m [38;2;29;185;84m|[0m [90m5:55  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m#########.[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m|[0m [90m3  [0m [38;2;29;185;84m|[0m [1;97mLet It Be               [0m [38;2;29;185;84m|[0m [90mThe Beatles     [0m [38;2;29;185;84m|[0m [90m3:50  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m#####.....[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m|[0m [90m4  [0m [38;2;29;185;84m|[0m [1;97mImagine                 [0m [38;2;29;185;84m|[0m [90mJohn Lennon     [0m [38;2;29;185;84m|[0m [90m3:04  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m####......[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m+-----+--------------------------+------------------+--------+------------+[0m
+[90mSongs: 4   Total length: 19 min 19 sec[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [91mThat is not a number. Try again.[0m
+Choose an option (0-11): [91mPlease enter a number from 0 to 11.[0m
+Choose an option (0-11): [2J[H
+[38;2;29;185;84m+-----+--------------------------+------------------+--------+------------+[0m
+[38;2;29;185;84m|[0m [1;97mNo [0m [38;2;29;185;84m|[0m [1;97mTitle                   [0m [38;2;29;185;84m|[0m [1;97mArtist          [0m [38;2;29;185;84m|[0m [1;97mLength[0m [38;2;29;185;84m|[0m [1;97m          [0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m+-----+--------------------------+------------------+--------+------------+[0m
+[38;2;29;185;84m|[0m [90m1  [0m [38;2;29;185;84m|[0m [1;97mHotel California        [0m [38;2;29;185;84m|[0m [90mEagles          [0m [38;2;29;185;84m|[0m [90m6:30  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m##########[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m|[0m [90m2  [0m [38;2;29;185;84m|[0m [1;97mBohemian Rhapsody       [0m [38;2;29;185;84m|[0m [90mQueen           [0m [38;2;29;185;84m|[0m [90m5:55  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m#########.[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m|[0m [90m3  [0m [38;2;29;185;84m|[0m [1;97mLet It Be               [0m [38;2;29;185;84m|[0m [90mThe Beatles     [0m [38;2;29;185;84m|[0m [90m3:50  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m#####.....[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m|[0m [90m4  [0m [38;2;29;185;84m|[0m [1;97mImagine                 [0m [38;2;29;185;84m|[0m [90mJohn Lennon     [0m [38;2;29;185;84m|[0m [90m3:04  [0m [38;2;29;185;84m|[0m [38;2;29;185;84m####......[0m [38;2;29;185;84m|[0m
+[38;2;29;185;84m+-----+--------------------------+------------------+--------+------------+[0m
+[90mSongs: 4   Total length: 19 min 19 sec[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+[90mPress Enter to go back to the menu...[0m[2J[H
+[38;2;29;185;84m+----------------------------------------+
+|[1;97m            PLAYLIST MANAGER            [38;2;29;185;84m|
++----------------------------------------+[0m
+[90mVector: size 4, capacity 4[0m  [38;2;29;185;84m[####][0m
+
+  [38;2;29;185;84m 1. [0mAdd a song at the end
+  [38;2;29;185;84m 2. [0mInsert a song at a position
+  [38;2;29;185;84m 3. [0mShow the playlist
+  [38;2;29;185;84m 4. [0mDelete a song
+  [38;2;29;185;84m 5. [0mEdit a song
+  [38;2;29;185;84m 6. [0mSort the playlist
+  [38;2;29;185;84m 7. [0mSearch a song by title
+  [38;2;29;185;84m 8. [0mReverse the playlist
+  [38;2;29;185;84m 9. [0mSave to file
+  [38;2;29;185;84m10. [0mLoad from file
+  [38;2;29;185;84m11. [0mClear the playlist
+  [38;2;29;185;84m 0. [0mExit
+Choose an option (0-11): [2J[HGoodbye!

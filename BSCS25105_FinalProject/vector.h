@@ -5,6 +5,7 @@
 #include <cstdlib>
 
 // Return codes   
+
 const int VEC_OK = 0; //success 
 const int VEC_ERR_ARG = -1; // null pointer or invalid argument 
 const int VEC_ERR_MEMORY = -2;// malloc/realloc failed or size overflow 

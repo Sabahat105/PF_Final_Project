@@ -12,7 +12,6 @@ struct Point
     int y;
 };
 
-
 struct Results
 {
     int total;
@@ -33,7 +32,6 @@ static void check(Results* r, bool condition, const char* name)
         cout << "FAIL: " << name << endl;
     }
 }
-
 
 // Compare functions used by find and sort.
 static int compare_int(const void* a, const void* b)
@@ -465,7 +463,6 @@ static void test_sort(Results* r)
     check(r, ints_equal(&v, sorted, 6), "a reversed vector is sorted correctly");
     check(r, vec_sort(&v, nullptr) == VEC_ERR_ARG, "sort with NULL compare function gives VEC_ERR_ARG");
     check(r, vec_sort(nullptr, compare_int) == VEC_ERR_ARG, "sort with NULL vector gives VEC_ERR_ARG");
-
     // a bigger vector, so the vector has grown many times
     vec_clear(&v);
     for (int i = 100; i >= 1; i--)
@@ -547,7 +544,6 @@ int main88()
     Results r;
     r.total = 0;
     r.passed = 0;
-
     test_create_destroy(&r);
     test_push_growth(&r);
     test_get_set(&r);
@@ -563,7 +559,6 @@ int main88()
     test_find(&r);
     test_sort(&r);
     test_struct_type(&r);
-
     cout << endl;
     cout << "Total: " << r.passed << " of " << r.total << " tests passed" << endl;
     if (r.passed == r.total)

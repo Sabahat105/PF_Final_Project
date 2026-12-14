@@ -363,7 +363,6 @@ static void show_playlist(const Vector* v)
         }
         total = total + s.seconds;
     }
-
     print_table_line();
     print_text_cell("No", NO_W, WHITE);
     print_text_cell("Title", TITLE_W, WHITE);
