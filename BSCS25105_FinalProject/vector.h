@@ -99,9 +99,9 @@ size_t vec_size(const Vector* v);
 size_t vec_capacity(const Vector* v);
 
 // vec_shrink: reduces the capacity to the size, to give back unused memory.
-// An empty vector keeps a capacity of 1.
-// The size and the elements do not change.
-// v: vector.
+//             An empty vector keeps a capacity of 1.
+//            The size and the elements do not change.
+// params : v is vector.
 // Returns: VEC_OK, VEC_ERR_ARG (v is NULL or not created), VEC_ERR_MEMORY.
 int vec_shrink(Vector* v);
 
@@ -129,9 +129,10 @@ int vec_reverse(Vector* v);
 // before b, and a positive number when a comes after b.
 typedef int (*VecCompare)(const void* a, const void* b);
 
+
 // vec_find: looks for the first element that is equal to *key.
 // v: vector, key: address of the value to look for,
-// cmp: the compare function (cmp(element, key) is 0 for a match).
+// cmp: the compare function 
 // Returns: the index of the first match, or -1 if not found
 // also -1 when v, key or cmp is NULL .
 long vec_find(const Vector* v, const void* key, VecCompare cmp);

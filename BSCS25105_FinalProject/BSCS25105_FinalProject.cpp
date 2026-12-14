@@ -90,7 +90,7 @@ static void draw(const Vector* v)
     cout << "]" << endl;
 }
 
-int main()
+int main44()
 {
     Vector v;
     int x, rc;

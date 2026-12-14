@@ -5,7 +5,7 @@
 #include <cstring>
 
 // Largest value a size_t can hold 
-static const size_t SIZE_LIMIT = (size_t)-1;
+static const size_t SIZE_LIMIT = (size_t) -1;
 /*
    Internal helper:
    makes sure there is room for one more element.
@@ -83,8 +83,24 @@ int vec_push(Vector* v, const void* elem)
     }
     uintptr_t base = (uintptr_t)v->data;
     uintptr_t e = (uintptr_t)elem;
-    bool inside = (e >= base && e < base + v->size * v->elem_size);
-    size_t offset = inside ? (size_t)(e - base) : 0;
+    bool inside; 
+    if (e >= base && e < base + v->size * v->elem_size)
+    {
+        inside = true;
+    }
+    else
+    {
+        inside = false;
+    }
+    size_t offset;
+    if (inside)
+    {
+        offset = (size_t)(e - base);
+    }
+    else
+    {
+        offset = 0;
+    }
     if (grow_if_full(v) != VEC_OK)
     {
         return VEC_ERR_MEMORY;
